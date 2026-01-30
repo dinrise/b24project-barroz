@@ -1,0 +1,22 @@
+{
+  "code": "ot_app",
+  "name": "Заявка охрана труда",
+  "description": "Создание заявок, генерация файлов и задач по ОТ",
+  "version": "1.0.0",
+  "scope": [
+    "crm",
+    "bizproc",
+    "user",
+    "user.userfield",
+    "im",
+    "lists",
+    "department",
+    "entity",
+    "disk",
+    "userfieldconfig",
+    "placement",
+    "task",
+    "tasks",
+    "tasks_extended"
+  ]
+}
